@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+      body {
+       
+        background-color: #f9f9f9;
+      }
+      .main {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: auto auto;
+        grid-template-areas:
+          "b1 b1 b2 b3"
+          "b4 b5 b5 b3";
+        gap: 20px;
+        width: 900px;
+        height: 500px;
+        /* border: 2px solid black; */
+        margin-left: 120px;
+        
+       
+       
+        
+               
+      }
+      img {
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        margin-top: 17px;
+        margin-left: 20px;
+      }
+      .one {
+        
+        grid-area: b1;
+        background-color: blueviolet;
+        border-radius: 10px;
+        box-shadow: 0 0 10px;
+        
+      }  
+      .name_badge{
+        display: flex;
+        gap:15px;
+      }
+       
+      
+      .two {
+        /* border:2px solid black; */
+        grid-area: b2;
+        background-color: rgb(60, 57, 57);
+        border-radius: 10px;
+         box-shadow: 0 0 10px;
+      }
+      .three {
+        /* border:2px solid black; */
+        grid-area: b3;
+        background-color: white;
+        border-radius: 10px;
+         box-shadow: 0 0 10px;
+      }
+      .four {
+        /* border:2px solid black; */
+        grid-area: b4;
+        background-color: white;
+        border-radius: 10px;
+         box-shadow: 0 0 10px;
+      }
+      .five {
+        /* border:2px solid black; */
+        grid-area: b5;
+        background-color: rgb(18, 18, 44);
+        border-radius: 10px;
+         box-shadow: 0 0 10px;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="one">
+        <div class="name_badge">
+        <img src="pic1.jpg" alt="icon" />
+        <p class="name">Daniel clifford <br /><t class="badge">Verified Graduate</t></p>
+       
+        </div>
+         <div class="content">
+          <p>Lorem ipsum dolor, sit amet consectetur <br>adipisicing elit. A sapiente unde minima <br> omnis corrupti, perferendis iure quis <br>porro quaerat numquam!</p>
+          <p class="part">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit aliquam 
+            <br>odio dolorem dolores, nulla amet perferendis architecto neque adipisci culpa <br> veritatis voluptate facere explicabo expedita nam quas recusandae saepe <br>Lorem, ipsum  dolor sit amet consectetur bradipisicing elit. Eveniet asperiores <br> velit accusamus  sit modi? Odio dolorem non iusto esse provident quod sit,<br> perspiciatis quidem officia doloribus fugiat, mollitia numquam beatae. </p>
+        </div>
+      </div>
+      <div class="two">
+        <div class="name_badge">
+        <img src="pic2.jpg" alt="icon" />
+        <p class="name">Jonathan Volters <br /> <t class="badge"> Verified Graduate</t></p>
+        </div>
+
+        <div class="content1">
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</p>
+          <p class="part1">Lorem ipsum, dolor sit amet consectetur adipisicing elit. At error blanditiis sapiente <br> ea quaerat nihil sit explicabo deserunt <br> maiores alias! Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas non harum recusandae nostrum eos necessitatibus dolorem commodi obcaecati tempora atque!</p>
+        </div>
+      </div>
+      <div class="three">
+        <div class="name_badge">
+        <img src="pic3.jpg" alt="icon" />
+        <p class="name1">Kira Vital <br />  <t class="badge1">Verified Graduate</t></p>
+        </div>
+        <div class="content2">
+          <p>Lorem ipsum dolor sit amet.nhwus ksjwisj</p>
+           <p class="part2">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Tempore recusandae illum, distinctio nisi ipsa quibusdam porro eaque. Iste explicabo eius aut consequatur sit illum molestiae, maxime, quaerat, minima sequi sunt. Aspernatur odit eius ullam quod, consequuntur adipisci iste inventore obcaecati perferendis tempore, laboriosam illo possimus libero dicta consequatur. Natus, corporis Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nisi, quae.</p><br>
+           <p class="part2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos cupiditate, explicabo, fugiat ullam odio itaque sequi neque asperiores distinctio voluptates vitae iure? Officiis atque inventore cupiditate accusantium nam ab. Ducimus?</p>
+        </div>
+      </div>
+      <div class="four">
+        <div class="name_badge">
+        <img src="pic1.jpg" alt="icon" />
+        <p class="name1">Jeanette Harmon<br /> <t class="badge1"> Verified Graduate</t></p>
+       </div>
+       <div class="content3">
+        <p >Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+        <p class="part3">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Exercitationem, quo eos saepe quidem maiores culpa hic ullam excepturi quia iure.</p>
+       </div>
+      </div>
+      <div class="five">
+        <div class="name_badge">
+        <img src="pic2.jpg" alt="icon" />
+        <p class="name">John Smith <br /> <t class="badge">Verified Graduate</t></p>
+        
+        </div>
+        <div class="content4">
+          <p>Lorem ipsum, dolor sit amet consectetur adipisicing.</p>
+          <p class="part4">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed error, iusto fugiat non laboriosam temporibus et dolorum laborum praesentium necessitatibus.</p>
+       </div>
+      </div>
+    </div>
+  </body>
+</html>
